@@ -31,5 +31,3 @@ modules:
       scope: system
       install:
         - io.gitlab.librewolf-community
-      remove:
-        - org.gnome.eog
