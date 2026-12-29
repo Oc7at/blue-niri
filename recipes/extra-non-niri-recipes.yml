@@ -12,3 +12,4 @@ modules:
         - wireguard-tools
         - tailscale
         - hidapi
+        - podman-compose
